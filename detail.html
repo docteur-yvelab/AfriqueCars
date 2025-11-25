@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Range Rover Evoque - AFRIQUE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">AFRI<span>QUE</span></a>
+            <ul class="nav-links">
+                <li><a href="/index.html">Accueil</a></li>
+                <li><a href="/fleet.html">Véhicules</a></li>
+                <li><a href="/services.html">Services</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="breadcrumb container">
+        <p><a href="index.html">Accueil</a> > <a href="index.html#fleet">Flotte</a> > <span>Range Rover Evoque</span></p>
+    </div>
+
+    <section class="car-detail section-padding">
+        <div class="container detail-grid">
+            
+            <div class="detail-left">
+                <div class="gallery">
+                    <div class="main-img">
+                        <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" id="currentImg" alt="Range Rover">
+                    </div>
+                    <div class="thumbnails">
+                        <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=60" class="thumb active" onclick="changeImage(this)">
+                        <img src="https://images.unsplash.com/photo-1503376763036-066120622c74?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=60" class="thumb" onclick="changeImage(this)">
+                        <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=60" class="thumb" onclick="changeImage(this)">
+                    </div>
+                </div>
+
+                <div class="car-info-text">
+                    <h2>Range Rover Evoque</h2>
+                    <p class="description">
+                        Vivez l'expérience du luxe ultime avec le Range Rover Evoque. Parfait pour les voyages d'affaires ou les escapades de week-end, ce SUV combine confort exceptionnel, technologie de pointe et performances robustes. Système audio Meridian, toit panoramique et sièges en cuir inclus.
+                    </p>
+
+                    <h3>Caractéristiques Techniques</h3>
+                    <div class="features-grid">
+                        <div class="feature-item"><i class="fas fa-gas-pump"></i> Diesel</div>
+                        <div class="feature-item"><i class="fas fa-tachometer-alt"></i> 0-100 km/h: 8.5s</div>
+                        <div class="feature-item"><i class="fas fa-cogs"></i> Automatique</div>
+                        <div class="feature-item"><i class="fas fa-snowflake"></i> Climatisation Bi-zone</div>
+                        <div class="feature-item"><i class="fas fa-suitcase"></i> 3 Valises</div>
+                        <div class="feature-item"><i class="fas fa-door-open"></i> 5 Portes</div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="detail-right">
+                <div class="booking-card">
+                    <div class="price-header">
+                        <span class="daily-price">85€ <small>/ jour</small></span>
+                        <span class="rating"><i class="fas fa-star"></i> 4.9 (120 avis)</span>
+                    </div>
+                    
+                    <form class="booking-form" id="bookingForm">
+                        <div class="form-group">
+                            <label>Lieu de prise en charge</label>
+                            <select>
+                                <option>Yaoundé - Aéroport Simalen</option>
+                                <option>Yaoundé - Centre Ville</option>
+                                <option>Douala - Bonabéri</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Du</label>
+                                <input type="date" id="startDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Au</label>
+                                <input type="date" id="endDate" required>
+                            </div>
+                        </div>
+
+                        <div class="extras">
+                            <label><input type="checkbox" value="10"> GPS (+10€)</label>
+                            <label><input type="checkbox" value="15"> Siège bébé (+15€)</label>
+                            <label><input type="checkbox" value="25"> Assurance Totale (+25€)</label>
+                        </div>
+
+                        <hr>
+                        
+                        <div class="total-price">
+                            <span>Total estimé :</span>
+                            <span id="totalDisplay">0€</span>
+                        </div>
+
+                        <button type="submit" class="btn-primary full-width">
+                            <a href="/booking.html">
+                                Réserver maintenant
+                            </a>
+                        </button>
+                        <p class="note">Aucun paiement requis aujourd'hui.</p>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2024 DriveEasy. Tous droits réservés.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

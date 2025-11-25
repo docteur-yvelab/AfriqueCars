@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Compte - AFRIQUE Location</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">AFRI<span>QUE</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="fleet.html">Véhicules</a></li>
+                <li><a href="contact.html">Aide</a></li>
+                </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="profile-section section-padding">
+        <div class="container profile-container">
+            
+            <aside class="profile-sidebar">
+                <div class="user-brief">
+                    <div class="profile-pic-wrapper">
+                        <img src="https://via.placeholder.com/100" alt="Profil" id="profilePic">
+                        <button class="edit-pic-btn"><i class="fas fa-camera"></i></button>
+                    </div>
+                    <h3 id="profileName">Chargement...</h3>
+                    <p id="profileEmail">...</p>
+                    <span class="member-badge"><i class="fas fa-crown"></i> Membre Gold</span>
+                </div>
+
+                <nav class="profile-nav">
+                    <button class="nav-item active" data-target="rentals">
+                        <i class="fas fa-car"></i> Mes Locations
+                    </button>
+                    <button class="nav-item" data-target="info">
+                        <i class="fas fa-user-edit"></i> Informations Personnelles
+                    </button>
+                    <button class="nav-item" data-target="security">
+                        <i class="fas fa-lock"></i> Sécurité
+                    </button>
+                    <button class="nav-item logout-btn" id="logoutBtn">
+                        <i class="fas fa-sign-out-alt"></i> Se déconnecter
+                    </button>
+                </nav>
+            </aside>
+
+            <main class="profile-content">
+                
+                <div id="rentals" class="content-section active">
+                    <h2>Historique de locations</h2>
+                    
+                    <div class="rental-card active-rental">
+                        <div class="rental-header">
+                            <span class="status-badge ongoing">En cours</span>
+                            <span class="rental-id">#LOC-8859</span>
+                        </div>
+                        <div class="rental-body">
+                            <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=60" alt="Car">
+                            <div class="rental-info">
+                                <h4>Range Rover Evoque</h4>
+                                <p><i class="fas fa-calendar-alt"></i> Du 20 Oct au 25 Oct</p>
+                                <p><i class="fas fa-map-marker-alt"></i> Douala </p>
+                            </div>
+                            <div class="rental-actions">
+                                <button class="btn-secondary btn-sm">Modifier</button>
+                                <button class="btn-outline btn-sm">Assistance</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rental-card">
+                        <div class="rental-header">
+                            <span class="status-badge completed">Terminée</span>
+                            <span class="rental-id">#LOC-1024</span>
+                        </div>
+                        <div class="rental-body">
+                            <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=60" alt="Car">
+                            <div class="rental-info">
+                                <h4>Toyota Camry</h4>
+                                <p><i class="fas fa-calendar-alt"></i> 12 Sept - 14 Sept</p>
+                                <p><i class="fas fa-map-marker-alt"></i> Yaound2 Musée Nationale</p>
+                            </div>
+                            <div class="rental-actions">
+                                <button class="btn-outline btn-sm">Facture PDF</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="info" class="content-section">
+                    <h2>Mes Informations</h2>
+                    <form class="profile-form">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>Prénom</label>
+                                <input type="text" value="Jean">
+                            </div>
+                            <div class="input-group">
+                                <label>Nom</label>
+                                <input type="text" value="Dupont">
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" value="jean.dupont@gmail.com" disabled style="background:#f0f0f0;">
+                        </div>
+                        <div class="input-group">
+                            <label>Téléphone</label>
+                            <input type="tel" value="06 12 34 56 78">
+                        </div>
+                        <div class="input-group">
+                            <label>Adresse</label>
+                            <input type="text" value="10 rue de la Paix, Yaoundé">
+                        </div>
+                        <button class="btn-primary">Sauvegarder les modifications</button>
+                    </form>
+                </div>
+
+                <div id="security" class="content-section">
+                    <h2>Sécurité du compte</h2>
+                    <p>Gérez votre mot de passe et vos préférences de connexion.</p>
+                    <br>
+                    <button class="btn-secondary">Changer le mot de passe</button>
+                </div>
+
+            </main>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

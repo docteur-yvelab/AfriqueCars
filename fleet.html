@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Flotte - AFRIQUE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">AFRI<span>QUE</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="fleet.html" class="active-link">Véhicules</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Notre Flotte</h1>
+            <p>Découvrez notre sélection de véhicules pour tous vos besoins de mobilité.</p>
+        </div>
+    </header>
+
+    <section class="fleet-section section-padding">
+        <div class="container">
+            
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">Tout voir</button>
+                <button class="filter-btn" data-filter="city">Citadines</button>
+                <button class="filter-btn" data-filter="suv">SUV & 4x4</button>
+                <button class="filter-btn" data-filter="luxury">Luxe & Sport</button>
+                <button class="filter-btn" data-filter="van">Utilitaires</button>
+            </div>
+
+            
+
+            <div class="fleet-grid" id="fleetGrid">
+                
+                <div class="car-card" data-category="suv">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Range Rover">
+                        <span class="badge">Populaire</span>
+                    </div>
+                    <div class="car-details">
+                        <h3>Toyota Prado</h3>
+                        <div class="specs">
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                            <span><i class="fas fa-cog"></i> Auto</span>
+                            <span><i class="fas fa-users"></i> 5 Places</span>
+                        </div>
+                        <div class="price">
+                            <p><strong>85€</strong> / jour</p>
+                            <a href="detail.html" class="btn-secondary">Voir détails</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="luxury">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Camaro">
+                    </div>
+                    <div class="car-details">
+                        <h3>Rav 4 && Toyota Auris</h3>
+                        <div class="specs">
+                            <span><i class="fas fa-gas-pump"></i> Essence</span>
+                            <span><i class="fas fa-cog"></i> Auto</span>
+                            <span><i class="fas fa-users"></i> 4 Places</span>
+                        </div>
+                        <div class="price">
+                            <p><strong>120€</strong> / jour</p>
+                            <a href="detail.html" class="btn-secondary">Voir détails</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="city">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Yaris">
+                        <span class="badge">Éco</span>
+                    </div>
+                    <div class="car-details">
+                        <h3>Toyota Camry</h3>
+                        <div class="specs">
+                            <span><i class="fas fa-bolt"></i> Hybride</span>
+                            <span><i class="fas fa-cog"></i> Manuelle</span>
+                            <span><i class="fas fa-users"></i> 5 Places</span>
+                        </div>
+                        <div class="price">
+                            <p><strong>45€</strong> / jour</p>
+                            <a href="detail.html" class="btn-secondary">Voir détails</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="city">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Fiat 500">
+                    </div>
+                    <div class="car-details">
+                        <h3>Toyota 115</h3>
+                        <div class="specs">
+                            <span><i class="fas fa-gas-pump"></i> Essence</span>
+                            <span><i class="fas fa-cog"></i> Manuelle</span>
+                            <span><i class="fas fa-users"></i> 4 Places</span>
+                        </div>
+                        <div class="price">
+                            <p><strong>35€</strong> / jour</p>
+                            <a href="detail.html" class="btn-secondary">Voir détails</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="luxury">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Mercedes">
+                    </div>
+                    <div class="car-details">
+                        <h3>Mercedes Classe C</h3>
+                        <div class="specs">
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                            <span><i class="fas fa-cog"></i> Auto</span>
+                            <span><i class="fas fa-users"></i> 5 Places</span>
+                        </div>
+                        <div class="price">
+                            <p><strong>110€</strong> / jour</p>
+                            <a href="detail.html" class="btn-secondary">Voir détails</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="van">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Van">
+                    </div>
+                    <div class="car-details">
+                        <h3>Mercedes V-Class</h3>
+                        <div class="specs">
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                            <span><i class="fas fa-cog"></i> Auto</span>
+                            <span><i class="fas fa-users"></i> 7 Places</span>
+                        </div>
+                        <div class="price">
+                            <p><strong>150€</strong> / jour</p>
+                            <a href="detail.html" class="btn-secondary">Voir détails</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-footer" class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Afri<span>Que</span></h3>
+                <p>Votre partenaire de confiance pour la location de voiture.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="fleet.html">Véhicules</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <p>Besoin d'aide ? Appelez-nous.</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2024 AFRIQUE. Tous droits réservés.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

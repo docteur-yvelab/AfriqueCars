@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFRIQUE - Location de Voitures Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">AFRI<span>QUE</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active-link">Accueil</a></li>
+                <li><a href="fleet.html">Véhicules</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <!-- <li><a href="login.html" class="btn-login">Se connecter</a></li> -->
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Louez la voiture de vos rêves</h1>
+            <p>Des prix imbattables, un kilométrage illimité et des options de prise en charge flexibles.</p>
+            
+            <!-- <form class="search-box">
+                <div class="input-group">
+                    <label><i class="fas fa-map-marker-alt"></i> Lieu de départ</label>
+                    <input type="text" placeholder="Ville, Aéroport...">
+                </div>
+                <div class="input-group">
+                    <label><i class="fas fa-calendar-alt"></i> Début</label>
+                    <input type="date">
+                </div>
+                <div class="input-group">
+                    <label><i class="fas fa-calendar-check"></i> Fin</label>
+                    <input type="date">
+                </div>
+                <button type="submit" class="btn-primary">Rechercher</button>
+            </form> -->
+        </div>
+    </section>
+    
+    
+
+    <section id="fleet" class="section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Modèles Populaires</h2>
+                <p>Choisissez parmi notre large gamme de véhicules premium et économiques.</p>
+            </div>
+
+            <div class="fleet-grid">
+                <div class="car-card">
+                    <div class="car-image">
+                        <!-- <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="SUV"> -->
+                        <img src="/image/toyotaCamry.jpg" alt="toyotacamry">
+
+                        <span class="badge">Populaire</span>
+                    </div>
+                    <div class="car-details">
+                        <h3>ToyotaCamry</h3>
+                        <div class="specs">
+                            <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                            <span><i class="fas fa-cog"></i> Auto</span>
+                            <span><i class="fas fa-users"></i> 5 Places</span>
+                        </div>
+                        <div class="price">
+                            <p><strong>85€</strong> / jour</p>
+                            <a href="detail.html" class="btn-secondary">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Sedan">
+                    </div>
+                    <div class="car-details">
+                        <h3> Toyota 115</h3>
+                        <div class="specs">
+                            <span><i class="fas fa-gas-pump"></i> Essence</span>
+                            <span><i class="fas fa-cog"></i> Auto</span>
+                            <span><i class="fas fa-users"></i> 4 Places</span>
+                        </div>
+                        <div class="price">
+                            <p><strong>120€</strong> / jour</p>
+                            <a href="#" class="btn-secondary">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-image">
+                        <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Compact">
+                    </div>
+                    <div class="car-details">
+                        <h3>Toyota Camry</h3>
+                        <div class="specs">
+                            <span><i class="fas fa-bolt"></i> Hybride</span>
+                            <span><i class="fas fa-cog"></i> Manuelle</span>
+                            <span><i class="fas fa-users"></i> 5 Places</span>
+                        </div>
+                        <div class="price">
+                            <p><strong>45€</strong> / jour</p>
+                            <a href="#" class="btn-secondary">Réserver</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pourquoi nous choisir ?</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-box">
+                    <i class="fas fa-headset"></i>
+                    <h3>Support 24/7</h3>
+                    <p>Une équipe dédiée prête à vous aider à tout moment de votre voyage.</p>
+                </div>
+                <div class="service-box">
+                    <i class="fas fa-wallet"></i>
+                    <h3>Meilleurs Prix</h3>
+                    <p>Nous garantissons les tarifs les plus compétitifs du marché.</p>
+                </div>
+                <div class="service-box">
+                    <i class="fas fa-car-crash"></i>
+                    <h3>Assurance Incluse</h3>
+                    <p>Roulez l'esprit tranquille avec notre couverture complète.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>AFRI<span>QUE</span></h3>
+                <p>Votre partenaire de confiance pour la location de voiture.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#fleet">Véhicules</a></li>
+                    <li><a href="condition.html">Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 128 RUE FOE, Yaoundé</p>
+                <p><i class="fas fa-phone"></i> +237 696 10 56 11</p>
+                <p><i class="fas fa-envelope"></i> contact@afriquecar.fr</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 AFRIQUE Location. Tous droits réservés.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
