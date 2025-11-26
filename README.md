@@ -1,6 +1,6 @@
-# 🚗 DriveEasy - Site Vitrine de Location de Voiture
+# 🚗 AFRIQUE - Site Vitrine de Location de Voiture
 
-Bienvenue sur le projet **DriveEasy**. Il s'agit d'un site vitrine moderne et responsive pour une agence de location de voiture fictive. Le projet est réalisé en **HTML5**, **CSS3** et **JavaScript** pur (Vanilla JS), sans dépendances externes lourdes.
+Bienvenue sur le projet **AFRIQUE**. Il s'agit d'un site vitrine moderne et responsive pour une agence de location de voiture fictive. Le projet est réalisé en **HTML5**, **CSS3** et **JavaScript** pur (Vanilla JS), sans dépendances externes lourdes.
 
 ## ✨ Fonctionnalités
 
